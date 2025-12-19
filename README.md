@@ -24,7 +24,7 @@ CleanTrack is a modern, full-stack equipment tracking application designed for m
 - **Database**: SQLite3 (Persistent `tracker.db` file)
 - **Tools**: Nodemon (Development)
 
-## 🚀 Getting Started
+## 🚀 How to Run Locally
 
 Follow these instructions to set up the project locally.
 
@@ -89,6 +89,27 @@ CleanTrack/
 │
 └── README.md
 ```
+
+## 🧠 Assumptions Made
+
+During the development of this application, the following assumptions were made:
+- **Environment**: The user has Node.js installed and ports `5000` (API) and `5173` (Client) are available.
+- **Data Persistence**: A local SQLite file (`tracker.db`) is sufficient for this assignment, avoiding the need for the user to install/configure PostgreSQL or MySQL.
+- **Single User**: No authentication or multi-tenancy was required; the app assumes a single-user trusted environment.
+- **Validation**: While basic validation exists (required fields), we assume users are generally cooperative (e.g., they won't try to inject malicious SQL, though sanitized queries are used).
+- **Design**: "Premium Design" was interpreted as custom, polished CSS with modern aesthetics (Glassmorphism, animations) rather than using a component library like Material UI or AntD.
+
+## 🔮 Future Improvements
+
+If more time were available, I would implement the following enhancements:
+
+- **Testing**: Add Unit and Integration tests using **Vitest** (Frontend) and **Jest/Supertest** (Backend) to ensure reliability.
+- **TypeScript**: Migrate the codebase to TypeScript for robust type safety and better developer experience.
+- **Authentication**: Implement JWT-based login to secure the application and support multiple users.
+- **Advanced Filtering/Sorting**: Add server-side pagination, sorting, and filtering for the equipment table to handle large datasets.
+- **Docker Support**: Create a `docker-compose.yml` file to spin up the entire stack with a single command.
+- **Audit Logging**: Track who made changes to equipment records and when (History tab).
+- **CI/CD**: Set up GitHub Actions for automated linting and build verification.
 
 ## 🔌 API Endpoints
 
