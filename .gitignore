@@ -1,0 +1,11 @@
+# Global Dependencies
+node_modules/
+
+# OS/Editor Configs
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# Logs
+*.log
